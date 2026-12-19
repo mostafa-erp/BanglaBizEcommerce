@@ -1,0 +1,54 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+userinfo.txt
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+dist-ssr/
+
+# Logs and temporary files
+logs/
+*.log
+*.local
+*.tmp
+
+# Backups and installers
+Backup/
+Installer/
+*.bak
+*.backup
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Database files
+*.mdf
+*.ldf
+*.bak
+
+# Temporary test files
+test.txt
+hucre-export-test.xlsx
+
+# Project backup files
+*.payment-backup
+*.before-*
+*.backup*
+
+# Local admin maintenance scripts
+backend/resetadmin.js
+
+# Local database inspection scripts containing user data
+backend/checkuser.js
